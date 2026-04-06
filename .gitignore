@@ -5,3 +5,5 @@
 node_modules
 .vite
 .lycheecache
+main/docs/fr-ca/customize/extensions/real-time-webtask-logs.mdx
+main/snippets/quickstart/backend/golang/jwt.go.mdx

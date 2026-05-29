@@ -46,4 +46,36 @@ See below for the rate limit policies for the Free subscription type.
 | Read email provider | GET | `/api/v2/emails/provider` | 5 | 25/minute | Any request |
 
 </Accordion>
+
+
+<Accordion title="SCIM API: Rate limits for the inbound SCIM API endpoints in Public cloud subscriptions that include Enterprise connections.">
+
+<table class="table"><thead>
+<tr>
+<th>Limit Type</th>
+<th>Endpoint Path</th>
+<th>Operation</th>
+<th>Limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Single SCIM connection endpoint</td>
+<td>`/scim/v2/connections/{connection-id}`</td>
+<td>Any request</td>
+<td>5 requests per second</td>
+</tr>
+<tr>
+<td>Global tenant limit for all SCIM connections</td>
+<td>`/scim/v2/connections/*`</td>
+<td>Any request</td>
+<td>5 requests per second</td>
+</tr>
+</tbody>
+</table>
+
+</Accordion>
+
+
+
 </AccordionGroup>
